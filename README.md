@@ -21,17 +21,26 @@ I'm Ishaan Sahu, a Computer Science Engineering student at SRM Institute of Scie
 
 ## Tracklist / Projects
 
-<img src="./assets/project-signals.svg" alt="Project signal artwork for CloudRestore, RiskBound, XAI NIDS and Eventra" width="100%" />
+**01 / [PCM NCERT RAG Assistant](https://github.com/ishaansahu22/pcm-ncert-rag-assistant)**  
+Semantic retrieval and grounded answers using LangChain and BGE embeddings.
 
-| Track | Project | Notes |
-| --- | --- | --- |
-| 01 | [PCM NCERT RAG Assistant](https://github.com/ishaansahu22/pcm-ncert-rag-assistant) | Semantic retrieval and grounded answers using LangChain and BGE embeddings. |
-| 02 | [Health Digital Twin](https://github.com/ishaansahu22/HEALTH_DIGITAL_TWIN) | Health risk prediction and explainable model outputs with Flask and SHAP. |
-| 03 | Conformal Health Risk Prediction | Classification and uncertainty visualization with XGBoost, MAPIE, and Streamlit. |
-| 04 | [CloudRestore](https://github.com/ishaansahu22/CloudRestore) | Cloud recovery project. |
-| 05 | [XAI NIDS Faithfulness](https://github.com/ishaansahu22/xai-nids-faithfulness) | Explainability research for network intrusion detection. |
-| 06 | [Eventra](https://github.com/ishaansahu22/eventra-project) | Event vendor discovery and booking interfaces. |
-| 07 | [Student Performance Analytics](https://github.com/ishaansahu22/student-performance-analytics-system) | Student performance analytics system. |
+**02 / [Health Digital Twin](https://github.com/ishaansahu22/HEALTH_DIGITAL_TWIN)**  
+Health risk prediction and explainable model outputs with Flask and SHAP.
+
+**03 / [RiskBound](https://github.com/ishaansahu22/RiskBound-AI-Conformal-Health-Risk-Prediction)**  
+Classification and uncertainty visualization with XGBoost, MAPIE, and Streamlit.
+
+**04 / [CloudRestore](https://github.com/ishaansahu22/CloudRestore)**  
+Cloud recovery project.
+
+**05 / [XAI NIDS Faithfulness](https://github.com/ishaansahu22/xai-nids-faithfulness)**  
+Explainability research for network intrusion detection.
+
+**06 / [Eventra](https://github.com/ishaansahu22/eventra-project)**  
+Event vendor discovery and booking interfaces.
+
+**07 / [Student Performance Analytics](https://github.com/ishaansahu22/student-performance-analytics-system)**  
+Student performance analytics system.
 
 ## Session log / Experience
 
