@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" role="img" aria-label="Ishaan Sahu studio terminal">
+<defs><pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 0H4" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect x="1" y="1" width="958" height="308" rx="12" fill="#101016" stroke="#393842"/>
+<rect x="1" y="1" width="958" height="308" rx="12" fill="url(#scan)"/>
+<path d="M1 42H959M1 269H959" stroke="#393842"/>
+<g font-family="monospace" font-size="13" fill="#aaa9b6">
+<text x="24" y="26" fill="#b69aff">●  ●  ●</text><text x="112" y="26">ISH / STUDIO TERMINAL</text><text x="790" y="26">SESSION 027</text>
+<text x="24" y="293">ish@dev:~$ profile --load</text><text x="740" y="293" fill="#b69aff">● SIGNAL ACTIVE</text></g>
+<g font-family="monospace"><text x="42" y="94" fill="#b69aff" font-size="15">///  ARTIST PROFILE</text>
+<text x="38" y="151" fill="#f3f0ff" font-weight="bold" font-size="53" letter-spacing="2">ISHAAN SAHU</text>
+<text x="42" y="185" fill="#bcb9ca" font-size="17">CSE '27  /  SOFTWARE  /  AI &amp; ML</text>
+<text x="42" y="226" fill="#858294" font-size="13">[ BUILD ]   [ EXPERIMENT ]   [ REPEAT ]</text></g>
+<g fill="#b69aff"><rect x="638" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;30;18;12" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="145;136;142;145" dur="1.10s" repeatCount="indefinite"/></rect>
+<rect x="649" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;67;37;12" dur="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="145;117.5;132.5;145" dur="1.28s" repeatCount="indefinite"/></rect>
+<rect x="660" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;104;56;12" dur="1.46s" repeatCount="indefinite"/><animate attributeName="y" values="145;99;123;145" dur="1.46s" repeatCount="indefinite"/></rect>
+<rect x="671" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;58;18;12" dur="1.64s" repeatCount="indefinite"/><animate attributeName="y" values="145;122;142;145" dur="1.64s" repeatCount="indefinite"/></rect>
+<rect x="682" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;95;37;12" dur="1.82s" repeatCount="indefinite"/><animate attributeName="y" values="145;103.5;132.5;145" dur="1.82s" repeatCount="indefinite"/></rect>
+<rect x="693" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;49;56;12" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="145;126.5;123;145" dur="1.10s" repeatCount="indefinite"/></rect>
+<rect x="704" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;86;18;12" dur="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="145;108;142;145" dur="1.28s" repeatCount="indefinite"/></rect>
+<rect x="715" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;40;37;12" dur="1.46s" repeatCount="indefinite"/><animate attributeName="y" values="145;131;132.5;145" dur="1.46s" repeatCount="indefinite"/></rect>
+<rect x="726" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;77;56;12" dur="1.64s" repeatCount="indefinite"/><animate attributeName="y" values="145;112.5;123;145" dur="1.64s" repeatCount="indefinite"/></rect>
+<rect x="737" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;31;18;12" dur="1.82s" repeatCount="indefinite"/><animate attributeName="y" values="145;135.5;142;145" dur="1.82s" repeatCount="indefinite"/></rect>
+<rect x="748" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;68;37;12" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="145;117;132.5;145" dur="1.10s" repeatCount="indefinite"/></rect>
+<rect x="759" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;105;56;12" dur="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="145;98.5;123;145" dur="1.28s" repeatCount="indefinite"/></rect>
+<rect x="770" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;59;18;12" dur="1.46s" repeatCount="indefinite"/><animate attributeName="y" values="145;121.5;142;145" dur="1.46s" repeatCount="indefinite"/></rect>
+<rect x="781" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;96;37;12" dur="1.64s" repeatCount="indefinite"/><animate attributeName="y" values="145;103;132.5;145" dur="1.64s" repeatCount="indefinite"/></rect>
+<rect x="792" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;50;56;12" dur="1.82s" repeatCount="indefinite"/><animate attributeName="y" values="145;126;123;145" dur="1.82s" repeatCount="indefinite"/></rect>
+<rect x="803" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;87;18;12" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="145;107.5;142;145" dur="1.10s" repeatCount="indefinite"/></rect>
+<rect x="814" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;41;37;12" dur="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="145;130.5;132.5;145" dur="1.28s" repeatCount="indefinite"/></rect>
+<rect x="825" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;78;56;12" dur="1.46s" repeatCount="indefinite"/><animate attributeName="y" values="145;112;123;145" dur="1.46s" repeatCount="indefinite"/></rect>
+<rect x="836" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;32;18;12" dur="1.64s" repeatCount="indefinite"/><animate attributeName="y" values="145;135;142;145" dur="1.64s" repeatCount="indefinite"/></rect>
+<rect x="847" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;69;37;12" dur="1.82s" repeatCount="indefinite"/><animate attributeName="y" values="145;116.5;132.5;145" dur="1.82s" repeatCount="indefinite"/></rect>
+<rect x="858" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;106;56;12" dur="1.10s" repeatCount="indefinite"/><animate attributeName="y" values="145;98;123;145" dur="1.10s" repeatCount="indefinite"/></rect>
+<rect x="869" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;60;18;12" dur="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="145;121;142;145" dur="1.28s" repeatCount="indefinite"/></rect>
+<rect x="880" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;97;37;12" dur="1.46s" repeatCount="indefinite"/><animate attributeName="y" values="145;102.5;132.5;145" dur="1.46s" repeatCount="indefinite"/></rect>
+<rect x="891" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;51;56;12" dur="1.64s" repeatCount="indefinite"/><animate attributeName="y" values="145;125.5;123;145" dur="1.64s" repeatCount="indefinite"/></rect>
+<rect x="902" y="145" width="6" height="12" rx="2"><animate attributeName="height" values="12;88;18;12" dur="1.82s" repeatCount="indefinite"/><animate attributeName="y" values="145;107;142;145" dur="1.82s" repeatCount="indefinite"/></rect></g>
+<path d="M638 235H910" stroke="#494454" stroke-width="2"/>
+<circle cx="638" cy="235" r="4" fill="#b69aff"><animate attributeName="cx" values="638;910;638" dur="8s" repeatCount="indefinite"/></circle>
+</svg>
